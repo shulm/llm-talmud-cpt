@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Training data and artifacts
+data/
+*.jsonl
+*.json
+*.safetensors
+*.pt
+*.pth
+*.bin
+checkpoint-*/
+final_model/
+interrupted_checkpoint/
+training_output/
+logs/
+runs/
+events.out.tfevents.*
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

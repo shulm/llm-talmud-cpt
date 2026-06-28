@@ -1,0 +1,8 @@
+accelerate
+boto3
+bitsandbytes
+datasets
+tensorboard
+torch
+tqdm
+transformers
